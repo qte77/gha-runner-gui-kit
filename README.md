@@ -37,6 +37,14 @@ run against your actual target and fix what breaks.
                                        # `gui-probe-screenshots-<os>`
 ```
 
+The action needs no `GITHUB_TOKEN` permissions of its own. If your job also
+checks out code, `contents: read` is enough, as in the example workflow:
+
+```yaml
+permissions:
+  contents: read
+```
+
 Use `installer-path` instead of `download-url` when the installer is
 already on the runner — e.g. one this same job just built and code-signed
 — rather than something to `curl` from a URL. `installer-path` takes

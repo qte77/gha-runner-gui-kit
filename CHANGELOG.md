@@ -26,6 +26,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The three workflows now limit the `GITHUB_TOKEN` to `contents: read`, which only the
+  checkout step uses. README shows the same block for callers.
 - `scripts/linux.sh`: the `sleep 2` after backgrounding Xvfb was a race, not a
   wait — a backgrounded Xvfb is not necessarily listening by the time the
   shell returns. Replaced with polling `xdpyinfo`. Also: both `scrot` captures
