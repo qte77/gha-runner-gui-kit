@@ -125,10 +125,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `.github/dependabot.yml`: weekly `github-actions` ecosystem updates,
+- `.github/dependabot.yml`: monthly `github-actions` ecosystem updates,
   grouped into `actions-security-updates` (`applies-to: security-updates`,
   all patterns) and `actions-version-updates` (`applies-to: version-updates`,
-  all patterns, `minor`/`patch` only — majors stay as separate PRs). No
+  all patterns, major versions included). No
   `github-codeql-action` group — this repo doesn't run CodeQL. No other
   ecosystem present (no package manifests).
 
